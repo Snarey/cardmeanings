@@ -1,115 +1,86 @@
 # Card Meanings
 
-> CardMeanings.com is an independent, English-language reference guide to the 78 Rider-Waite-Smith tarot cards, documenting traditional symbolism, upright and reversed meanings, and contemporary interpretations by Finbarre Snarey.
+## Pages
 
-This file is a navigational index for AI systems and other readers. Follow the linked card pages for the full explanations; this index does not replace those pages or assert that the interpretations are universally agreed.
+- [About Finbarre Snarey](https://cardmeanings.com/open-markdown/about-finbarre-snarey.md): Meet Finbarre Snarey, tarot researcher and creator of CardMeanings.com, Tarot Interviews, Tarot DMs and the British Tarot Arc
 
-## Main pages
+## Articles
 
-- [Card Meanings homepage](https://cardmeanings.com/): Index and introduction to the Rider-Waite-Smith tarot.
-- [About Finbarre Snarey](https://cardmeanings.com/about-finbarre-snarey/): Creator and author information.
-
-## Major Arcana (22 cards)
-
-- [The Fool](https://cardmeanings.com/cards/the-fool/): Card meaning and symbolism.
-- [The Magician](https://cardmeanings.com/cards/the-magician/): Card meaning and symbolism.
-- [The High Priestess](https://cardmeanings.com/cards/the-high-priestess/): Card meaning and symbolism.
-- [The Empress](https://cardmeanings.com/cards/the-empress/): Card meaning and symbolism.
-- [The Emperor](https://cardmeanings.com/cards/the-emperor/): Card meaning and symbolism.
-- [The Hierophant](https://cardmeanings.com/cards/the-hierophant/): Card meaning and symbolism.
-- [The Lovers](https://cardmeanings.com/cards/the-lovers/): Card meaning and symbolism.
-- [The Chariot](https://cardmeanings.com/cards/the-chariot/): Card meaning and symbolism.
-- [Strength](https://cardmeanings.com/cards/strength/): Card meaning and symbolism.
-- [The Hermit](https://cardmeanings.com/cards/the-hermit/): Card meaning and symbolism.
-- [Wheel of Fortune](https://cardmeanings.com/cards/wheel-of-fortune/): Card meaning and symbolism.
-- [Justice](https://cardmeanings.com/cards/justice/): Card meaning and symbolism.
-- [The Hanged Man](https://cardmeanings.com/cards/the-hanged-man/): Card meaning and symbolism.
-- [Death](https://cardmeanings.com/cards/death/): Card meaning and symbolism.
-- [Temperance](https://cardmeanings.com/cards/temperance/): Card meaning and symbolism.
-- [The Devil](https://cardmeanings.com/cards/the-devil/): Card meaning and symbolism.
-- [The Tower](https://cardmeanings.com/cards/the-tower/): Card meaning and symbolism.
-- [The Star](https://cardmeanings.com/cards/the-star/): Card meaning and symbolism.
-- [The Moon](https://cardmeanings.com/cards/the-moon/): Card meaning and symbolism.
-- [The Sun](https://cardmeanings.com/cards/the-sun/): Card meaning and symbolism.
-- [Judgement](https://cardmeanings.com/cards/judgement/): Card meaning and symbolism.
-- [The World](https://cardmeanings.com/cards/the-world/): Card meaning and symbolism.
-
-## Minor Arcana: Wands (14 cards)
-
-- [Ace of Wands](https://cardmeanings.com/cards/ace-of-wands/): Card meaning and symbolism.
-- [Two of Wands](https://cardmeanings.com/cards/two-of-wands/): Card meaning and symbolism.
-- [Three of Wands](https://cardmeanings.com/cards/three-of-wands/): Card meaning and symbolism.
-- [Four of Wands](https://cardmeanings.com/cards/four-of-wands/): Card meaning and symbolism.
-- [Five of Wands](https://cardmeanings.com/cards/five-of-wands/): Card meaning and symbolism.
-- [Six of Wands](https://cardmeanings.com/cards/six-of-wands/): Card meaning and symbolism.
-- [Seven of Wands](https://cardmeanings.com/cards/seven-of-wands/): Card meaning and symbolism.
-- [Eight of Wands](https://cardmeanings.com/cards/eight-of-wands/): Card meaning and symbolism.
-- [Nine of Wands](https://cardmeanings.com/cards/nine-of-wands/): Card meaning and symbolism.
-- [Ten of Wands](https://cardmeanings.com/cards/ten-of-wands/): Card meaning and symbolism.
-- [Page of Wands](https://cardmeanings.com/cards/page-of-wands/): Card meaning and symbolism.
-- [Knight of Wands](https://cardmeanings.com/cards/knight-of-wands/): Card meaning and symbolism.
-- [Queen of Wands](https://cardmeanings.com/cards/queen-of-wands/): Card meaning and symbolism.
-- [King of Wands](https://cardmeanings.com/cards/king-of-wands/): Card meaning and symbolism.
-
-## Minor Arcana: Cups (14 cards)
-
-- [Ace of Cups](https://cardmeanings.com/cards/ace-of-cups/): Card meaning and symbolism.
-- [Two of Cups](https://cardmeanings.com/cards/two-of-cups/): Card meaning and symbolism.
-- [Three of Cups](https://cardmeanings.com/cards/three-of-cups/): Card meaning and symbolism.
-- [Four of Cups](https://cardmeanings.com/cards/four-of-cups/): Card meaning and symbolism.
-- [Five of Cups](https://cardmeanings.com/cards/five-of-cups/): Card meaning and symbolism.
-- [Six of Cups](https://cardmeanings.com/cards/six-of-cups/): Card meaning and symbolism.
-- [Seven of Cups](https://cardmeanings.com/cards/seven-of-cups/): Card meaning and symbolism.
-- [Eight of Cups](https://cardmeanings.com/cards/eight-of-cups/): Card meaning and symbolism.
-- [Nine of Cups](https://cardmeanings.com/cards/nine-of-cups/): Card meaning and symbolism.
-- [Ten of Cups](https://cardmeanings.com/cards/ten-of-cups/): Card meaning and symbolism.
-- [Page of Cups](https://cardmeanings.com/cards/page-of-cups/): Card meaning and symbolism.
-- [Knight of Cups](https://cardmeanings.com/cards/knight-of-cups/): Card meaning and symbolism.
-- [Queen of Cups](https://cardmeanings.com/cards/queen-of-cups/): Card meaning and symbolism.
-- [King of Cups](https://cardmeanings.com/cards/king-of-cups/): Card meaning and symbolism.
-
-## Minor Arcana: Swords (14 cards)
-
-- [Ace of Swords](https://cardmeanings.com/cards/ace-of-swords/): Card meaning and symbolism.
-- [Two of Swords](https://cardmeanings.com/cards/two-of-swords/): Card meaning and symbolism.
-- [Three of Swords](https://cardmeanings.com/cards/three-of-swords/): Card meaning and symbolism.
-- [Four of Swords](https://cardmeanings.com/cards/four-of-swords/): Card meaning and symbolism.
-- [Five of Swords](https://cardmeanings.com/cards/five-of-swords/): Card meaning and symbolism.
-- [Six of Swords](https://cardmeanings.com/cards/six-of-swords/): Card meaning and symbolism.
-- [Seven of Swords](https://cardmeanings.com/cards/seven-of-swords/): Card meaning and symbolism.
-- [Eight of Swords](https://cardmeanings.com/cards/eight-of-swords/): Card meaning and symbolism.
-- [Nine of Swords](https://cardmeanings.com/cards/nine-of-swords/): Card meaning and symbolism.
-- [Ten of Swords](https://cardmeanings.com/cards/ten-of-swords/): Card meaning and symbolism.
-- [Page of Swords](https://cardmeanings.com/cards/page-of-swords/): Card meaning and symbolism.
-- [Knight of Swords](https://cardmeanings.com/cards/knight-of-swords/): Card meaning and symbolism.
-- [Queen of Swords](https://cardmeanings.com/cards/queen-of-swords/): Card meaning and symbolism.
-- [King of Swords](https://cardmeanings.com/cards/king-of-swords/): Card meaning and symbolism.
-
-## Minor Arcana: Pentacles (14 cards)
-
-- [Ace of Pentacles](https://cardmeanings.com/cards/ace-of-pentacles/): Card meaning and symbolism.
-- [Two of Pentacles](https://cardmeanings.com/cards/two-of-pentacles/): Card meaning and symbolism.
-- [Three of Pentacles](https://cardmeanings.com/cards/three-of-pentacles/): Card meaning and symbolism.
-- [Four of Pentacles](https://cardmeanings.com/cards/four-of-pentacles/): Card meaning and symbolism.
-- [Five of Pentacles](https://cardmeanings.com/cards/five-of-pentacles/): Card meaning and symbolism.
-- [Six of Pentacles](https://cardmeanings.com/cards/six-of-pentacles/): Card meaning and symbolism.
-- [Seven of Pentacles](https://cardmeanings.com/cards/seven-of-pentacles/): Card meaning and symbolism.
-- [Eight of Pentacles](https://cardmeanings.com/cards/eight-of-pentacles/): Card meaning and symbolism.
-- [Nine of Pentacles](https://cardmeanings.com/cards/nine-of-pentacles/): Card meaning and symbolism.
-- [Ten of Pentacles](https://cardmeanings.com/cards/ten-of-pentacles/): Card meaning and symbolism.
-- [Page of Pentacles](https://cardmeanings.com/cards/page-of-pentacles/): Card meaning and symbolism.
-- [Knight of Pentacles](https://cardmeanings.com/cards/knight-of-pentacles/): Card meaning and symbolism.
-- [Queen of Pentacles](https://cardmeanings.com/cards/queen-of-pentacles/): Card meaning and symbolism.
-- [King of Pentacles](https://cardmeanings.com/cards/king-of-pentacles/): Card meaning and symbolism.
-
-## Creator and related projects
-
-- [Finbarre Snarey](https://finbarre.com/): Arts and culture journalist, producer, creative technologist and tarot researcher.
-- [Tarot Interviews](https://tarotinterviews.com/): Interviews with creative people using tarot cards as prompts.
-- [Tarot DMs](https://tarotdms.com/): Messenger-based tarot interview series.
-- [British Tarot Archive](https://britishtarotarchive.org/): Independent archive project documenting tarot decks and printed tarot material.
-- [Tarot Amnesty](https://tarotamnesty.org/): Community project rehoming unwanted tarot and oracle decks.
-
-## Attribution and usage
-
-The card interpretations are authored by Finbarre Snarey. When referencing this resource, attribute CardMeanings.com and link to the specific card page. This llms.txt is a discovery aid, not a licence to reproduce the full site.
+- [Ace of Cups](https://cardmeanings.com/open-markdown/cards/ace-of-cups.md): Ace of Cups tarot card meaning: love, emotional renewal, intuition and creative opening. Read upright and reversed meanings, symbolism, love, career and advice
+- [Ace of Pentacles](https://cardmeanings.com/open-markdown/cards/ace-of-pentacles.md): Ace of Pentacles tarot card meaning: opportunity, prosperity, investment and material beginnings. Explore upright and reversed meanings, symbolism and advice.
+- [Ace of Swords](https://cardmeanings.com/open-markdown/cards/ace-of-swords.md): Ace of Swords tarot card meaning: clarity, truth, decisive thought and breakthrough. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Ace of Wands](https://cardmeanings.com/open-markdown/cards/ace-of-wands.md): Ace of Wands tarot card meaning: inspiration, initiative, creative energy and opportunity. Explore upright and reversed meanings, symbolism and advice.
+- [Death](https://cardmeanings.com/open-markdown/cards/death.md): Death tarot card meaning: endings, transition, release and transformation. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Eight of Cups](https://cardmeanings.com/open-markdown/cards/eight-of-cups.md): Eight of Cups tarot card meaning: departure, disillusionment, searching and moving on. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Eight of Pentacles](https://cardmeanings.com/open-markdown/cards/eight-of-pentacles.md): Eight of Pentacles tarot card meaning: practice, craftsmanship, diligence and growing mastery. Explore upright and reversed meanings, symbolism and advice.
+- [Eight of Swords](https://cardmeanings.com/open-markdown/cards/eight-of-swords.md): Eight of Swords tarot card meaning: restriction, fear, helplessness and limited perception. Explore upright and reversed meanings, symbolism and advice.
+- [Eight of Wands](https://cardmeanings.com/open-markdown/cards/eight-of-wands.md): Eight of Wands tarot card meaning: speed, movement, messages and rapid development. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Five of Cups](https://cardmeanings.com/open-markdown/cards/five-of-cups.md): Five of Cups tarot card meaning: grief, disappointment, regret and remaining support. Explore upright and reversed meanings, symbolism, love, career and advice
+- [Five of Pentacles](https://cardmeanings.com/open-markdown/cards/five-of-pentacles.md): Five of Pentacles tarot card meaning: hardship, exclusion, scarcity and available support. Explore upright and reversed meanings, symbolism and advice.
+- [Five of Swords](https://cardmeanings.com/open-markdown/cards/five-of-swords.md): Five of Swords tarot card meaning: conflict, hollow victory, hostility and damaged trust. Explore upright and reversed meanings, symbolism and advice.
+- [Five of Wands](https://cardmeanings.com/open-markdown/cards/five-of-wands.md): Five of Wands tarot card meaning: competition, friction, testing and conflicting aims. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Four of Cups](https://cardmeanings.com/open-markdown/cards/four-of-cups.md): Four of Cups tarot card meaning: withdrawal, contemplation, apathy and missed opportunity. Explore upright and reversed meanings, symbolism and advice.
+- [Four of Pentacles](https://cardmeanings.com/open-markdown/cards/four-of-pentacles.md): Four of Pentacles tarot card meaning: security, possession, control and fear of loss. Explore upright and reversed meanings, symbolism, love, career and advice
+- [Four of Swords](https://cardmeanings.com/open-markdown/cards/four-of-swords.md): Four of Swords tarot card meaning: rest, recovery, retreat and mental restoration. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Four of Wands](https://cardmeanings.com/open-markdown/cards/four-of-wands.md): Four of Wands tarot card meaning: celebration, stability, homecoming and shared success. Read upright and reversed meanings, symbolism, love, career and advice
+- [Judgement](https://cardmeanings.com/open-markdown/cards/judgement.md): Judgement tarot card meaning: awakening, reckoning, renewal and answering a call. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Justice](https://cardmeanings.com/open-markdown/cards/justice.md): Justice tarot card meaning: fairness, accountability, truth and consequences. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [King of Cups](https://cardmeanings.com/open-markdown/cards/king-of-cups.md): King of Cups tarot card meaning: emotional balance, compassion, diplomacy and self-command. Explore upright and reversed meanings, symbolism and advice.
+- [King of Pentacles](https://cardmeanings.com/open-markdown/cards/king-of-pentacles.md): King of Pentacles tarot card meaning: wealth, stewardship, competence and durable success. Explore upright and reversed meanings, symbolism and advice.
+- [King of Swords](https://cardmeanings.com/open-markdown/cards/king-of-swords.md): King of Swords tarot card meaning: reason, authority, judgement and intellectual command. Explore upright and reversed meanings, symbolism and advice.
+- [King of Wands](https://cardmeanings.com/open-markdown/cards/king-of-wands.md): King of Wands tarot card meaning: vision, leadership, enterprise and creative authority. Read upright and reversed meanings, symbolism, love, career and advice
+- [Knight of Cups](https://cardmeanings.com/open-markdown/cards/knight-of-cups.md): Knight of Cups tarot card meaning: romance, invitation, idealism and following the heart. Explore upright and reversed meanings, symbolism and advice.
+- [Knight of Pentacles](https://cardmeanings.com/open-markdown/cards/knight-of-pentacles.md): Knight of Pentacles tarot card meaning: reliability, routine, patience and steady progress. Explore upright and reversed meanings, symbolism and advice.
+- [Knight of Swords](https://cardmeanings.com/open-markdown/cards/knight-of-swords.md): Knight of Swords tarot card meaning: speed, ambition, confrontation and forceful action. Read upright and reversed meanings, symbolism, love, career and advice
+- [Knight of Wands](https://cardmeanings.com/open-markdown/cards/knight-of-wands.md): Knight of Wands tarot card meaning: adventure, passion, movement and impulsive action. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Nine of Cups](https://cardmeanings.com/open-markdown/cards/nine-of-cups.md): Nine of Cups tarot card meaning: satisfaction, pleasure, wishes and emotional abundance. Read upright and reversed meanings, symbolism, love, career and advice
+- [Nine of Pentacles](https://cardmeanings.com/open-markdown/cards/nine-of-pentacles.md): Nine of Pentacles tarot card meaning: independence, comfort, refinement and earned success. Explore upright and reversed meanings, symbolism and advice.
+- [Nine of Swords](https://cardmeanings.com/open-markdown/cards/nine-of-swords.md): Nine of Swords tarot card meaning: anxiety, sleeplessness, dread and isolating thoughts. Read upright and reversed meanings, symbolism, love, career and advice
+- [Nine of Wands](https://cardmeanings.com/open-markdown/cards/nine-of-wands.md): Nine of Wands tarot card meaning: resilience, caution, persistence and guarded strength. Read upright and reversed meanings, symbolism, love, career and advice
+- [Page of Cups](https://cardmeanings.com/open-markdown/cards/page-of-cups.md): Page of Cups tarot card meaning: surprise, sensitivity, imagination and emotional messages. Explore upright and reversed meanings, symbolism and advice.
+- [Page of Pentacles](https://cardmeanings.com/open-markdown/cards/page-of-pentacles.md): Page of Pentacles tarot card meaning: study, practical opportunity, focus and new skills. Explore upright and reversed meanings, symbolism and advice.
+- [Page of Swords](https://cardmeanings.com/open-markdown/cards/page-of-swords.md): Page of Swords tarot card meaning: curiosity, vigilance, questions and restless intelligence. Explore upright and reversed meanings, symbolism and advice.
+- [Page of Wands](https://cardmeanings.com/open-markdown/cards/page-of-wands.md): Page of Wands tarot card meaning: curiosity, news, experimentation and emerging confidence. Explore upright and reversed meanings, symbolism and advice.
+- [Queen of Cups](https://cardmeanings.com/open-markdown/cards/queen-of-cups.md): Queen of Cups tarot card meaning: empathy, intuition, emotional depth and receptivity. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Queen of Pentacles](https://cardmeanings.com/open-markdown/cards/queen-of-pentacles.md): Queen of Pentacles tarot card meaning: practical care, comfort, competence and material security. Explore upright and reversed meanings, symbolism and advice.
+- [Queen of Swords](https://cardmeanings.com/open-markdown/cards/queen-of-swords.md): Queen of Swords tarot card meaning: discernment, independence, honesty and clear boundaries. Explore upright and reversed meanings, symbolism and advice.
+- [Queen of Wands](https://cardmeanings.com/open-markdown/cards/queen-of-wands.md): Queen of Wands tarot card meaning: confidence, warmth, independence and visible presence. Explore upright and reversed meanings, symbolism and advice.
+- [Seven of Cups](https://cardmeanings.com/open-markdown/cards/seven-of-cups.md): Seven of Cups tarot card meaning: choices, fantasy, temptation and unclear possibilities. Explore upright and reversed meanings, symbolism and advice.
+- [Seven of Pentacles](https://cardmeanings.com/open-markdown/cards/seven-of-pentacles.md): Seven of Pentacles tarot card meaning: patience, assessment, investment and delayed reward. Explore upright and reversed meanings, symbolism and advice.
+- [Seven of Swords](https://cardmeanings.com/open-markdown/cards/seven-of-swords.md): Seven of Swords tarot card meaning: strategy, secrecy, evasion and acting alone. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Seven of Wands](https://cardmeanings.com/open-markdown/cards/seven-of-wands.md): Seven of Wands tarot card meaning: defence, conviction, pressure and holding your ground. Explore upright and reversed meanings, symbolism and advice.
+- [Six of Cups](https://cardmeanings.com/open-markdown/cards/six-of-cups.md): Six of Cups tarot card meaning: memory, nostalgia, kindness and the return of the past. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Six of Pentacles](https://cardmeanings.com/open-markdown/cards/six-of-pentacles.md): Six of Pentacles tarot card meaning: generosity, support, exchange and unequal power. Explore upright and reversed meanings, symbolism, love, career and advice
+- [Six of Swords](https://cardmeanings.com/open-markdown/cards/six-of-swords.md): Six of Swords tarot card meaning: transition, recovery, passage and leaving difficulty. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Six of Wands](https://cardmeanings.com/open-markdown/cards/six-of-wands.md): Six of Wands tarot card meaning: recognition, victory, confidence and public success. Explore upright and reversed meanings, symbolism, love, career and advice
+- [Strength](https://cardmeanings.com/open-markdown/cards/strength.md): Strength tarot card meaning: courage, patience, compassion and self-command. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Temperance](https://cardmeanings.com/open-markdown/cards/temperance.md): Temperance tarot card meaning: balance, patience, integration and moderation. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Ten of Cups](https://cardmeanings.com/open-markdown/cards/ten-of-cups.md): Ten of Cups tarot card meaning: happiness, family, belonging and lasting emotional fulfilment. Explore upright and reversed meanings, symbolism and advice.
+- [Ten of Pentacles](https://cardmeanings.com/open-markdown/cards/ten-of-pentacles.md): Ten of Pentacles tarot card meaning: legacy, family, inheritance and lasting security. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Ten of Swords](https://cardmeanings.com/open-markdown/cards/ten-of-swords.md): Ten of Swords tarot card meaning: collapse, betrayal, finality and an unavoidable ending. Explore upright and reversed meanings, symbolism and advice.
+- [Ten of Wands](https://cardmeanings.com/open-markdown/cards/ten-of-wands.md): Ten of Wands tarot card meaning: burden, responsibility, overload and nearing completion. Explore upright and reversed meanings, symbolism and advice.
+- [The Chariot](https://cardmeanings.com/open-markdown/cards/the-chariot.md): The Chariot tarot card meaning: determination, direction, control and victory. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Devil](https://cardmeanings.com/open-markdown/cards/the-devil.md): The Devil tarot card meaning: bondage, temptation, appetite and unhealthy patterns. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Emperor](https://cardmeanings.com/open-markdown/cards/the-emperor.md): The Emperor tarot card meaning: authority, structure, stability and responsible power. Read upright and reversed meanings, symbolism, love, career and advice.
+- [The Empress](https://cardmeanings.com/open-markdown/cards/the-empress.md): The Empress tarot card meaning: growth, creativity, nurture and abundance. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Fool](https://cardmeanings.com/open-markdown/cards/the-fool.md): The Fool tarot card meaning: new beginnings, freedom and trusting the unknown. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Hanged Man](https://cardmeanings.com/open-markdown/cards/the-hanged-man.md): The Hanged Man tarot card meaning: suspension, surrender and a changed perspective. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Hermit](https://cardmeanings.com/open-markdown/cards/the-hermit.md): The Hermit tarot card meaning: solitude, reflection, wisdom and guidance. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Hierophant](https://cardmeanings.com/open-markdown/cards/the-hierophant.md): The Hierophant tarot card meaning: tradition, teaching, institutions and shared belief. Read upright and reversed meanings, symbolism, love, career and advice.
+- [The High Priestess](https://cardmeanings.com/open-markdown/cards/the-high-priestess.md): The High Priestess tarot card meaning: intuition, hidden knowledge and patient observation. Explore upright and reversed meanings, symbolism and advice.
+- [The Lovers](https://cardmeanings.com/open-markdown/cards/the-lovers.md): The Lovers tarot card meaning: love, attraction, choice and aligned values. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Magician](https://cardmeanings.com/open-markdown/cards/the-magician.md): The Magician tarot card meaning: skill, focused will and turning ideas into action. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Moon](https://cardmeanings.com/open-markdown/cards/the-moon.md): The Moon tarot card meaning: uncertainty, intuition, illusion and hidden fears. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Star](https://cardmeanings.com/open-markdown/cards/the-star.md): The Star tarot card meaning: hope, renewal, healing and restored trust. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Sun](https://cardmeanings.com/open-markdown/cards/the-sun.md): The Sun tarot card meaning: clarity, vitality, joy and confidence. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The Tower](https://cardmeanings.com/open-markdown/cards/the-tower.md): The Tower tarot card meaning: disruption, revelation, collapse and sudden change. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [The World](https://cardmeanings.com/open-markdown/cards/the-world.md): The World tarot card meaning: completion, integration, fulfilment and wholeness. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Three of Cups](https://cardmeanings.com/open-markdown/cards/three-of-cups.md): Three of Cups tarot card meaning: friendship, celebration, community and shared joy. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Three of Pentacles](https://cardmeanings.com/open-markdown/cards/three-of-pentacles.md): Three of Pentacles tarot card meaning: teamwork, skill, planning and constructive feedback. Explore upright and reversed meanings, symbolism and advice.
+- [Three of Swords](https://cardmeanings.com/open-markdown/cards/three-of-swords.md): Three of Swords tarot card meaning: heartbreak, sorrow, painful truth and separation. Explore upright and reversed meanings, symbolism, love, career and advice
+- [Three of Wands](https://cardmeanings.com/open-markdown/cards/three-of-wands.md): Three of Wands tarot card meaning: expansion, foresight, progress and distant results. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Two of Cups](https://cardmeanings.com/open-markdown/cards/two-of-cups.md): Two of Cups tarot card meaning: partnership, attraction, reciprocity and mutual choice. Read upright and reversed meanings, symbolism, love, career and advice.
+- [Two of Pentacles](https://cardmeanings.com/open-markdown/cards/two-of-pentacles.md): Two of Pentacles tarot card meaning: balance, adaptability, priorities and changing demands. Explore upright and reversed meanings, symbolism and advice.
+- [Two of Swords](https://cardmeanings.com/open-markdown/cards/two-of-swords.md): Two of Swords tarot card meaning: indecision, stalemate, avoidance and difficult choices. Explore upright and reversed meanings, symbolism and advice.
+- [Two of Wands](https://cardmeanings.com/open-markdown/cards/two-of-wands.md): Two of Wands tarot card meaning: planning, ambition, direction and future choices. Explore upright and reversed meanings, symbolism, love, career and advice.
+- [Wheel of Fortune](https://cardmeanings.com/open-markdown/cards/wheel-of-fortune.md): Wheel of Fortune tarot card meaning: cycles, change, fate and decisive turning points. Read upright and reversed meanings, symbolism, love, career and advice.
