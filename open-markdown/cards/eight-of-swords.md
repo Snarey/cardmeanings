@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:16:35.577Z
 - Description: Eight of Swords tarot card meaning: restriction, fear, helplessness and limited perception. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Blindfold, Castle, Grey Sky, Mountain, Rope, Sword, Swords, Water
 
 ## Constriction
 

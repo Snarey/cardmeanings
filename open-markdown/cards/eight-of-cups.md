@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:11:47.201Z
 - Description: Eight of Cups tarot card meaning: departure, disillusionment, searching and moving on. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Cup, Cups, Dusk Blue Sky, Moon, Mountain, Wand, Water
 
 ## Pilgrimage
 

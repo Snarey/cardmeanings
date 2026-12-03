@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:12:29.228Z
 - Description: Ten of Cups tarot card meaning: happiness, family, belonging and lasting emotional fulfilment. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Child, Couple, Cup, Cups, Field, Rainbow, Tree, Water
 
 ## Benediction
 

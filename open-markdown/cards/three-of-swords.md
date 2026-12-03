@@ -5,7 +5,7 @@
 - Updated: 2026-07-13T15:05:58.159Z
 - Description: Three of Swords tarot card meaning: heartbreak, sorrow, painful truth and separation. Explore upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Cloud, Grey Sky, Heart, Sword, Swords
 
 ## Laceration
 

@@ -2,10 +2,10 @@
 
 - Original: https://cardmeanings.com/cards/the-star/
 - Published: 2026-07-10T17:54:02.843Z
-- Updated: 2026-07-19T17:14:59.642Z
+- Updated: 2026-12-03T20:30:33.268Z
 - Description: The Star tarot card meaning: hope, renewal, healing and restored trust. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Major Arcana
+- Tags: Bird, Blue Sky, Field, Major Arcana, Mountain, Star, Tree, Water
 
 ## Replenishment
 

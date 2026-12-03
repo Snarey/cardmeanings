@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:06:52.587Z
 - Description: Nine of Wands tarot card meaning: resilience, caution, persistence and guarded strength. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, Mountain, Wand, Wands
 
 ## Redoubt
 

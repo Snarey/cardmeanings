@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:17:40.011Z
 - Description: Page of Swords tarot card meaning: curiosity, vigilance, questions and restless intelligence. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Bird, Blue Sky, Cloud, Mountain, Sword, Swords, Tree, Water
 
 ## Inquiry
 

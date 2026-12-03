@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:19:05.512Z
 - Description: Two of Pentacles tarot card meaning: balance, adaptability, priorities and changing demands. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Blue Sky, Boat, Infinity Symbol, Pentacle, Pentacles, Water
 
 ## Juggle
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:03:40.474Z
 - Description: Two of Wands tarot card meaning: planning, ambition, direction and future choices. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: City, Grey Sky, Mountain, Wand, Wands, Water
 
 ## Prospect
 

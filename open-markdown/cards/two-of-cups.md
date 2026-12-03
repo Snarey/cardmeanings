@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:09:32.764Z
 - Description: Two of Cups tarot card meaning: partnership, attraction, reciprocity and mutual choice. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Couple, Cup, Cups, Lion, Snake, Wings
 
 ## Mutuality
 

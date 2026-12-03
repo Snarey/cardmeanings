@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:07:16.088Z
 - Description: Ten of Wands tarot card meaning: burden, responsibility, overload and nearing completion. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, City, Tree, Wand, Wands
 
 ## Freight
 

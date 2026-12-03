@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:17:16.134Z
 - Description: Ten of Swords tarot card meaning: collapse, betrayal, finality and an unavoidable ending. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Black Sky, Mountain, Sword, Swords, Water
 
 ## Terminus
 

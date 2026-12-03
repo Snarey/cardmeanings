@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:10:14.382Z
 - Description: Four of Cups tarot card meaning: withdrawal, contemplation, apathy and missed opportunity. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Cloud, Cup, Cups, Field, Hand, Tree
 
 ## Listlessness
 

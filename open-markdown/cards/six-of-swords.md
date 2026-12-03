@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:15:58.390Z
 - Description: Six of Swords tarot card meaning: transition, recovery, passage and leaving difficulty. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Boat, Child, Grey Sky, Sword, Swords, Water
 
 ## Crossing
 

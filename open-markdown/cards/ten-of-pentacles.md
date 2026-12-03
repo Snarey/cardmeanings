@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:22:16.408Z
 - Description: Ten of Pentacles tarot card meaning: legacy, family, inheritance and lasting security. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Blue Sky, Child, City, Couple, Dog, Fruit, Pentacle, Pentacles
 
 ## Patrimony
 

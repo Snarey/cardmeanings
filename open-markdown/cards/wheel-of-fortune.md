@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:10:29.607Z
 - Description: Wheel of Fortune tarot card meaning: cycles, change, fate and decisive turning points. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Bird, Book, Bull, Cloud, Lion, Major Arcana, Snake, Sphinx, Sword, Wheel, Wings
+- Tags: Angel, Bird, Blue Sky, Book, Bull, Cloud, Lion, Major Arcana, Snake, Sphinx, Sword, Wheel, Wings
 
 ## Vicissitude
 

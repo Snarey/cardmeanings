@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:06:18.819Z
 - Description: Eight of Wands tarot card meaning: speed, movement, messages and rapid development. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, Field, Tree, Wand, Wands, Water
 
 ## Velocity
 

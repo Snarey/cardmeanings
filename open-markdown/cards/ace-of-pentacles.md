@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:18:53.295Z
 - Description: Ace of Pentacles tarot card meaning: opportunity, prosperity, investment and material beginnings. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Cloud, Flower, Garden, Glow, Grey Sky, Hand, Mountain, Path, Pentacle, Pentacles
 
 ## Endowment
 

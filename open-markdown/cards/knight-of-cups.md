@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:13:09.641Z
 - Description: Knight of Cups tarot card meaning: romance, invitation, idealism and following the heart. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Armour, Blue Sky, Cup, Cups, Horse, Mountain, Water, Wings
 
 ## Courtship
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:04:41.477Z
 - Description: Four of Wands tarot card meaning: celebration, stability, homecoming and shared success. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Castle, Couple, Flower, Fruit, Wand, Wands, Wreath, Yellow Sky
 
 ## Festivity
 

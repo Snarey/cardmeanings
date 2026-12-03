@@ -5,7 +5,7 @@
 - Updated: 2026-10-08T07:51:58.823Z
 - Description: Nine of Pentacles tarot card meaning: independence, comfort, refinement and earned success. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Bird, Fruit, Garden, Pentacle, Pentacles, Tree, Yellow Sky
 
 ## Estate
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-14T17:45:00.905Z
 - Description: The Hermit tarot card meaning: solitude, reflection, wisdom and guidance. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Dusk Blue Sky, Glow, Major Arcana, Mountain, Snow, Star, Wand
+- Tags: Dusk Blue Sky, Glow, Lantern, Major Arcana, Mountain, Snow, Star, Wand
 
 ## Seclusion
 

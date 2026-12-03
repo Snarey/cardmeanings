@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:22:31.625Z
 - Description: Page of Pentacles tarot card meaning: study, practical opportunity, focus and new skills. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Field, Mountain, Pentacle, Pentacles, Tree, Yellow Sky
 
 ## Novitiate
 

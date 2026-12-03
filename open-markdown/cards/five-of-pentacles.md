@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:20:04.459Z
 - Description: Five of Pentacles tarot card meaning: hardship, exclusion, scarcity and available support. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Church, Pentacle, Pentacles, Snow
 
 ## Privation
 

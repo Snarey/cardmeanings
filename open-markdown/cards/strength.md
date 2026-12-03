@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:15:07.178Z
 - Description: Strength tarot card meaning: courage, patience, compassion and self-command. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Flower, Infinity Symbol, Lion, Major Arcana, Mountain, Yellow Sky
+- Tags: Flower, Infinity Symbol, Lion, Major Arcana, Mountain, Tree, Wreath, Yellow Sky
 
 ## Composure
 

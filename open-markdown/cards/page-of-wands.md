@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:07:43.115Z
 - Description: Page of Wands tarot card meaning: curiosity, news, experimentation and emerging confidence. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, Mountain, Salamander, Wand, Wands
 
 ## Scout
 

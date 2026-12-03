@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:08:40.606Z
 - Description: The Chariot tarot card meaning: determination, direction, control and victory. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Armour, City, Crown, Major Arcana, Moon, Shield, Sphinx, Star, Wheel, Wings, Yellow Sky
+- Tags: Armour, City, Crown, Major Arcana, Moon, Pillar, Shield, Sphinx, Star, Wand, Water, Wheel, Wings, Yellow Sky
 
 ## Advance
 

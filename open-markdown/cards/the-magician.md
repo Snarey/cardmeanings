@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:04:48.382Z
 - Description: The Magician tarot card meaning: skill, focused will and turning ideas into action. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Cup, Flower, Garden, Infinity Symbol, Major Arcana, Pentacle, Table, Wand, White Wand, Yellow Sky
+- Tags: Cup, Flower, Garden, Infinity Symbol, Major Arcana, Pentacle, Sword, Table, Wand, White Wand, Yellow Sky
 
 ## Agency
 

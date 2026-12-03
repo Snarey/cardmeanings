@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:05:06.674Z
 - Description: Five of Wands tarot card meaning: competition, friction, testing and conflicting aims. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, Wand, Wands
 
 ## Contest
 

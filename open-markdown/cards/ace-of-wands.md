@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:03:15.824Z
 - Description: Ace of Wands tarot card meaning: inspiration, initiative, creative energy and opportunity. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Castle, Cloud, Field, Glow, Grey Sky, Hand, Mountain, Tree, Wand, Wands, Water
 
 ## Kindling
 

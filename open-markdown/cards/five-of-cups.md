@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:10:47.712Z
 - Description: Five of Cups tarot card meaning: grief, disappointment, regret and remaining support. Explore upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Bridge, Castle, Cup, Cups, Grey Sky, Water
 
 ## Elegy
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:14:20.118Z
 - Description: Ace of Swords tarot card meaning: clarity, truth, decisive thought and breakthrough. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Cloud, Crown, Glow, Grey Sky, Hand, Mountain, Sword, Swords
 
 ## Incision
 

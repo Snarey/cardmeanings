@@ -5,7 +5,7 @@
 - Updated: 2026-10-08T07:53:19.023Z
 - Description: Ace of Cups tarot card meaning: love, emotional renewal, intuition and creative opening. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Bird, Cloud, Cross, Cup, Cups, Flower, Glow, Grey Sky, Hand, Water, Wings
 
 ## Outpouring
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:20:49.765Z
 - Description: Eight of Pentacles tarot card meaning: practice, craftsmanship, diligence and growing mastery. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: City, Grey Sky, Pentacle, Pentacles
 
 ## Artisanship
 

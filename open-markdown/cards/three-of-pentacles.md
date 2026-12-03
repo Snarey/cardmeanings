@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:19:17.850Z
 - Description: Three of Pentacles tarot card meaning: teamwork, skill, planning and constructive feedback. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Church, Pentacle, Pentacles, Pillar
 
 ## Masonry
 

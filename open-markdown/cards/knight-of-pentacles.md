@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:22:47.281Z
 - Description: Knight of Pentacles tarot card meaning: reliability, routine, patience and steady progress. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Armour, Field, Horse, Pentacle, Pentacles, Yellow Sky
 
 ## Constancy
 

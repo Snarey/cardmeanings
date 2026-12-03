@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:16:16.580Z
 - Description: Seven of Swords tarot card meaning: strategy, secrecy, evasion and acting alone. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Sword, Swords, Yellow Sky
 
 ## Subterfuge
 

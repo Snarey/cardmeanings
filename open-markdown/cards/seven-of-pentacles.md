@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:20:37.323Z
 - Description: Seven of Pentacles tarot card meaning: patience, assessment, investment and delayed reward. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Field, Grey Sky, Mountain, Pentacle, Pentacles
 
 ## Ripening
 

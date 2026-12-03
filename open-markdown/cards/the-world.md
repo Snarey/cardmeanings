@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:19:08.937Z
 - Description: The World tarot card meaning: completion, integration, fulfilment and wholeness. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Major Arcana, White Wand
+- Tags: Bird, Blue Sky, Bull, Cloud, Lion, Major Arcana, Wand, White Wand, Wreath
 
 ## Culmination
 

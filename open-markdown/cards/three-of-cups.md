@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:09:54.673Z
 - Description: Three of Cups tarot card meaning: friendship, celebration, community and shared joy. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Cup, Cups, Flower, Fruit, Wreath
 
 ## Camaraderie
 

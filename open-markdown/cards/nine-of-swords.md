@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:16:55.608Z
 - Description: Nine of Swords tarot card meaning: anxiety, sleeplessness, dread and isolating thoughts. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Sword, Swords
 
 ## Torment
 

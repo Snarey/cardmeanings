@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:16:11.798Z
 - Description: The Moon tarot card meaning: uncertainty, intuition, illusion and hidden fears. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Major Arcana
+- Tags: Blue Sky, Crayfish, Dog, Major Arcana, Moon, Mountain, Path, Tower, Water, Wolf
 
 ## Penumbra
 

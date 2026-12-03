@@ -5,7 +5,7 @@
 - Updated: 2026-10-08T07:55:14.485Z
 - Description: Queen of Cups tarot card meaning: empathy, intuition, emotional depth and receptivity. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Child, Crown, Cup, Cups, Throne, Water
 
 ## Attunement
 

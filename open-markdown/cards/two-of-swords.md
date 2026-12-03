@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:14:41.395Z
 - Description: Two of Swords tarot card meaning: indecision, stalemate, avoidance and difficult choices. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Blindfold, Dusk Blue Sky, Moon, Sword, Swords, Water
 
 ## Impasse
 

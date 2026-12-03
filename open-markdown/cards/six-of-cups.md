@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:11:07.455Z
 - Description: Six of Cups tarot card meaning: memory, nostalgia, kindness and the return of the past. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Child, City, Cup, Cups, Flower, Garden
 
 ## Keepsake
 

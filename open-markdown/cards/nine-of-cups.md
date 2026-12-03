@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:12:11.565Z
 - Description: Nine of Cups tarot card meaning: satisfaction, pleasure, wishes and emotional abundance. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Cup, Cups
 
 ## Savour
 

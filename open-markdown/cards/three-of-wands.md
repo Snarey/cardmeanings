@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:25:46.874Z
 - Description: Three of Wands tarot card meaning: expansion, foresight, progress and distant results. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Boat, Cliff, Mountain, Wand, Wands, Water, Yellow Sky
 
 ## Outreach
 

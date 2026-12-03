@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:20:22.324Z
 - Description: Six of Pentacles tarot card meaning: generosity, support, exchange and unequal power. Explore upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: City, Grey Sky, Pentacle, Pentacles, Scale
 
 ## Alms
 

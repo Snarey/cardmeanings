@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:16:44.176Z
 - Description: The Sun tarot card meaning: clarity, vitality, joy and confidence. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Major Arcana
+- Tags: Blue Sky, Child, Flag, Flower, Horse, Major Arcana, Sun
 
 ## Radiance
 

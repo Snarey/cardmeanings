@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:08:09.935Z
 - Description: The Lovers tarot card meaning: love, attraction, choice and aligned values. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Angel, Cloud, Couple, Major Arcana, Mountain, Snake, Sun, Tree, Wings
+- Tags: Angel, Blue Sky, Cloud, Couple, Fire, Fruit, Major Arcana, Mountain, Snake, Sun, Tree, Wings
 
 ## Concord
 

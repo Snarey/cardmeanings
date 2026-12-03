@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:05:57.343Z
 - Description: The Empress tarot card meaning: growth, creativity, nurture and abundance. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Crown, Field, Fruit, Heart, Major Arcana, Shield, Star, Tree, Water, Yellow Sky
+- Tags: Crown, Field, Flower, Fruit, Heart, Major Arcana, Shield, Star, Throne, Tree, Water, Yellow Sky
 
 ## Verdancy
 

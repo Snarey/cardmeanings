@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:11:25.660Z
 - Description: Seven of Cups tarot card meaning: choices, fantasy, temptation and unclear possibilities. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Blue Sky, Castle, Cloud, Cup, Cups, Snake, Veil, Wreath
 
 ## Phantasm
 

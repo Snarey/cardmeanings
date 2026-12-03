@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:15:39.255Z
 - Description: Five of Swords tarot card meaning: conflict, hollow victory, hostility and damaged trust. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Blue Sky, Cloud, Sword, Swords, Water
 
 ## Pyrrhic
 

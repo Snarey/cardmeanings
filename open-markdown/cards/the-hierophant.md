@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:07:25.304Z
 - Description: The Hierophant tarot card meaning: tradition, teaching, institutions and shared belief. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Church, Cross, Crown, Flower, Major Arcana, Pillar, Throne
+- Tags: Church, Cross, Crown, Flower, Key, Major Arcana, Pillar, Throne
 
 ## Lineage
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:08:01.560Z
 - Description: Knight of Wands tarot card meaning: adventure, passion, movement and impulsive action. Read upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Armour, Blue Sky, Horse, Mountain, Salamander, Wand, Wands
 
 ## Gallop
 

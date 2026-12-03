@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:12:33.220Z
 - Description: Death tarot card meaning: endings, transition, release and transformation. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Armour, Child, Flag, Flower, Glow, Horse, Major Arcana, Sun, Tower, Water
+- Tags: Armour, Boat, Child, Flag, Flower, Glow, Grey Sky, Horse, Major Arcana, Sun, Tower, Water
 
 ## Shedding
 

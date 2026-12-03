@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:18:19.015Z
 - Description: Queen of Swords tarot card meaning: discernment, independence, honesty and clear boundaries. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Bird, Blue Sky, Cloud, Crown, Sword, Swords, Throne, Tree
 
 ## Acuity
 

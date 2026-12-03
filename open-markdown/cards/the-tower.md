@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:14:31.065Z
 - Description: The Tower tarot card meaning: disruption, revelation, collapse and sudden change. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Black Sky, Cloud, Couple, Crown, Fire, Major Arcana, Mountain, Tower
+- Tags: Black Sky, Cloud, Couple, Crown, Fire, Lightning, Major Arcana, Mountain, Tower
 
 ## Rupture
 

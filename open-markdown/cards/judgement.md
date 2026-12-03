@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:18:17.626Z
 - Description: Judgement tarot card meaning: awakening, reckoning, renewal and answering a call. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Major Arcana
+- Tags: Angel, Blue Sky, Child, Cloud, Coffin, Cross, Flag, Major Arcana, Mountain, Snow, Trumpet, Water, Wings
 
 ## Recall
 

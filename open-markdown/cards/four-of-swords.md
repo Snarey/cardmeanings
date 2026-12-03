@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:15:22.184Z
 - Description: Four of Swords tarot card meaning: rest, recovery, retreat and mental restoration. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Swords
+- Tags: Armour, Church, Sword, Swords
 
 ## Interlude
 

@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:08:20.384Z
 - Description: Queen of Wands tarot card meaning: confidence, warmth, independence and visible presence. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, Cat, Crown, Flower, Lion, Mountain, Throne, Wand, Wands
 
 ## Magnetism
 

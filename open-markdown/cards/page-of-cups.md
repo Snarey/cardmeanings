@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:12:49.291Z
 - Description: Page of Cups tarot card meaning: surprise, sensitivity, imagination and emotional messages. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Cup, Cups, Fish, Grey Sky, Water
 
 ## Wonderment
 

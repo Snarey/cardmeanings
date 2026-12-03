@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:23:23.656Z
 - Description: King of Pentacles tarot card meaning: wealth, stewardship, competence and durable success. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Bull, Castle, Crown, Fruit, Pentacle, Pentacles, Throne, Yellow Sky
 
 ## Custodianship
 

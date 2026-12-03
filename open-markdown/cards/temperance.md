@@ -5,7 +5,7 @@
 - Updated: 2026-07-19T17:13:08.219Z
 - Description: Temperance tarot card meaning: balance, patience, integration and moderation. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
-- Tags: Angel, Cup, Flower, Major Arcana, Mountain, Path, Water, Wings
+- Tags: Angel, Cup, Flower, Glow, Grey Sky, Major Arcana, Mountain, Path, Water, Wings
 
 ## Calibration
 

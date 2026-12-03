@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:23:08.128Z
 - Description: Queen of Pentacles tarot card meaning: practical care, comfort, competence and material security. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: Crown, Flower, Fruit, Garden, Mountain, Pentacle, Pentacles, Rabbit, Throne, Yellow Sky
 
 ## Hearthcraft
 

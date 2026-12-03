@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:19:33.978Z
 - Description: Four of Pentacles tarot card meaning: security, possession, control and fear of loss. Explore upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
-- Tags: Pentacles
+- Tags: City, Crown, Grey Sky, Pentacle, Pentacles
 
 ## Clutch
 

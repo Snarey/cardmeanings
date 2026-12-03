@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:13:54.796Z
 - Description: King of Cups tarot card meaning: emotional balance, compassion, diplomacy and self-command. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Cups
+- Tags: Boat, Crown, Cup, Cups, Fish, Grey Sky, Throne, Water
 
 ## Equanimity
 

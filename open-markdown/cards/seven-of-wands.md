@@ -5,7 +5,7 @@
 - Updated: 2026-07-12T14:05:59.350Z
 - Description: Seven of Wands tarot card meaning: defence, conviction, pressure and holding your ground. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
-- Tags: Wands
+- Tags: Blue Sky, Cliff, Wand, Wands, Water
 
 ## Rampart
 
