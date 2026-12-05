@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/the-devil/
 - Published: 2026-07-10T17:53:39.391Z
-- Updated: 2026-07-19T17:13:54.412Z
+- Updated: 2026-12-05T16:16:55.347Z
 - Description: The Devil tarot card meaning: bondage, temptation, appetite and unhealthy patterns. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
 - Tags: Black Sky, Chain, Couple, Fire, Fruit, Major Arcana, Pentacle, Wings
 
-## Entanglement
+## **Indulgence**
 
  
 
