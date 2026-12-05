@@ -2,56 +2,59 @@
 
 - Original: https://cardmeanings.com/about-finbarre-snarey/
 - Published: 2026-07-12T16:05:51.062Z
-- Updated: 2026-09-17T18:43:54.027Z
+- Updated: 2026-12-05T15:18:11.546Z
 - Description: Meet Finbarre Snarey, tarot researcher and creator of CardMeanings.com, Tarot Interviews, Tarot DMs and the British Tarot Arc
 - Author: Finbarre Snarey
 
-I’m Finbarre Snarey, a tarot researcher, journalist and creator of CardMeanings.com.
+I am Finbarre Snarey, a tarot historian and researcher based in Beeston, Nottinghamshire, and the creator of CardMeanings.com.
 
  
 
-I have worked with tarot for more than thirty years, with a particular interest in the Rider-Waite-Smith tradition and the ways tarot functions as a living practice, storytelling system and tool for conversation.
+I have read and studied tarot for more than thirty years. I am particularly interested in the Rider-Waite-Smith tradition, the artwork of Pamela Colman Smith and how people use tarot in their everyday lives.
 
  
 
-I created CardMeanings.com as a practical reference guide to all 78 Rider-Waite-Smith tarot cards. Each guide brings together the symbolism of Pamela Colman Smith’s artwork, A. E. Waite’s original 1910 text, historical context and interpretations developed through decades of research and reading the cards.
+I created CardMeanings.com to make tarot card meanings accessible to everyone. Whether you are learning to read tarot, exploring a familiar deck or looking for a quick reference during a reading, I hope you find something useful here.
 
  
 
-My wider work explores tarot as both a cultural practice and a method for creating conversations. I created **Tarot Interviews**, an audio interview format in which randomly selected tarot cards generate questions for writers, musicians, artists and other creative figures, and **Tarot DMs**, a written interview format conducted through mobile messaging apps.
+Each of the 78 card guides explores upright and reversed meanings, [the symbolism of Pamela Colman Smith’s artwork](https://cardmeanings.com/tags/), A. E. Waite’s original 1910 text and interpretations drawn from my own experience and research.
 
  
 
-I am also founder and curator of the **British Tarot Archive**, an independent archive documenting and preserving material connected with the history, practice and culture of tarot in Britain.
+## My wider work
 
  
 
-In 2026, I coordinated the community submission documenting **Rider-Waite-Smith tarot reading practice in the UK** for the UK Inventories of Living Heritage. The submission has progressed through the initial compliance stage to consideration by the Review Panel.
+I founded the **British Tarot Archive** and work with a team of volunteers to document and preserve Britain's tarot heritage.
 
  
 
-In June 2026, I presented *Tarot Reading as Living Heritage: Documenting Contemporary Rider-Waite-Smith Practice in the UK* at **Tarot Cultures**, organised by Goldsmiths, University of London. In November 2026, I will also present research at the **Society of Antiquaries of London** as part of its Collections & Research Day at Burlington House.
+I also created **Tarot Interviews**, a podcast in which randomly selected tarot cards generate questions for my guests, and **Tarot DMs**, a pioneering written interview series that concluded with its 50th conversation in October 2026.
 
  
 
-CardMeanings.com forms part of this wider body of work: documenting the cards, tracing the traditions behind their meanings, examining how those meanings have developed, and providing a clear and useful guide to interpreting the Rider-Waite-Smith tarot today.
+Through **Tarot Amnesty**, I help unwanted tarot and oracle decks find new homes, encouraging more people to discover and enjoy the cards.
 
  
+
+In 2026, I coordinated the community submission for Rider-Waite-Smith tarot reading practice in the United Kingdom to the UK Inventories of Living Heritage.
+
+ 
+
+I have presented my research at Goldsmiths, University of London, Tate Britain and the Society of Antiquaries of London. My work has also featured in Forbes.
+
+ 
+
+CardMeanings.com brings together my enthusiasm for tarot, my research into its history and my experience as a reader. I hope these guides help you develop your own understanding of the cards and discover details you might never have noticed before.
 
  
 
 ## Elsewhere
 
  
-- **My Online Portfolio**  
-  Journalism, research, projects, talks and media work.  
-  [https://finbarre.com/](https://finbarre.com/)
-- **Tarot Interviews**  
-  Audio conversations with writers, musicians, artists and other creative figures, guided by randomly selected tarot cards.  
-  [https://tarotinterviews.com/](https://tarotinterviews.com/)
-- **Tarot DMs**  
-  Written conversations conducted through mobile messaging apps and guided by the cards.  
-  [https://tarotdms.com/](https://tarotdms.com/)
-- **British Tarot Archive**  
-  An independent archive documenting and preserving tarot history, practice and culture in Britain.  
-  [https://britishtarotarchive.org](https://britishtarotarchive.org/)
+- [**Finbarre.com**](https://finbarre.com/) - My research, talks, projects and media appearances.
+- [**British Tarot Archive**](https://britishtarotarchive.org/) - Preserving and celebrating Britain's tarot heritage.
+- [**Tarot Interviews**](https://tarotinterviews.com/) - Conversations with creative people, guided by tarot cards.
+- [**Tarot DMs**](https://tarotdms.com/) - An archive of 50 conversations conducted through mobile messaging apps.
+- [**Tarot Amnesty**](https://tarotamnesty.org/) - Finding new homes for unwanted tarot and oracle decks.
