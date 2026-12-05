@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Field, Mountain, Pentacle, Pentacles, Tree, Yellow Sky
 
-## Novitiate
+## Apprentice
 
  
 

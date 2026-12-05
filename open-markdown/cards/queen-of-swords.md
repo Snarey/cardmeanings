@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Bird, Blue Sky, Cloud, Crown, Sword, Swords, Throne, Tree
 
-## Acuity
+## Clarity
 
  
 

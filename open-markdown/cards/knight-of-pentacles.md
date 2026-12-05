@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Armour, Field, Horse, Pentacle, Pentacles, Yellow Sky
 
-## Constancy
+## Reliability
 
  
 

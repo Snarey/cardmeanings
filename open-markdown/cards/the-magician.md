@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/the-magician/
 - Published: 2026-07-10T17:37:42.418Z
-- Updated: 2026-07-19T17:04:48.382Z
+- Updated: 2026-12-05T16:04:04.913Z
 - Description: The Magician tarot card meaning: skill, focused will and turning ideas into action. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
 - Tags: Cup, Flower, Garden, Infinity Symbol, Major Arcana, Pentacle, Sword, Table, Wand, White Wand, Yellow Sky
 
-## Agency
+## Will
 
  
 

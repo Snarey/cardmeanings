@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Armour, Crown, Major Arcana, Mountain, Ram, Throne
 
-## Stewardship
+## Responsibility
 
  
 

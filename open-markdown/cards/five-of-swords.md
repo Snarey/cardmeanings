@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Cloud, Sword, Swords, Water
 
-## Pyrrhic
+## Costly Victory
 
  
 

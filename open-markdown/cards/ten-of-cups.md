@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Child, Couple, Cup, Cups, Field, Rainbow, Tree, Water
 
-## Benediction
+## Blessing
 
  
 

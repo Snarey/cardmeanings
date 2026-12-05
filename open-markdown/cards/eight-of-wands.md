@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Field, Tree, Wand, Wands, Water
 
-## Velocity
+## Speed
 
  
 

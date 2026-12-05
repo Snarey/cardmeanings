@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Bird, Blue Sky, Bull, Cloud, Lion, Major Arcana, Wand, White Wand, Wreath
 
-## Culmination
+## Completion
 
  
 

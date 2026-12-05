@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Armour, Church, Sword, Swords
 
-## Interlude
+## Pause
 
  
 

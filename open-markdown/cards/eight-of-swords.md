@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Blindfold, Castle, Grey Sky, Mountain, Rope, Sword, Swords, Water
 
-## Constriction
+## Restriction
 
  
 

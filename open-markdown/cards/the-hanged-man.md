@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Glow, Grey Sky, Major Arcana, Rope, Tree
 
-## Reorientation
+## New Perspective
 
  
 

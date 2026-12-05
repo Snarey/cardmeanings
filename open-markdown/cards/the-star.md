@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Bird, Blue Sky, Field, Major Arcana, Mountain, Star, Tree, Water
 
-## Replenishment
+## Renewal
 
  
 

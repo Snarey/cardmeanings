@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/king-of-swords/
 - Published: 2026-07-10T18:12:03.866Z
-- Updated: 2026-07-12T14:18:36.336Z
+- Updated: 2026-12-05T16:02:44.304Z
 - Description: King of Swords tarot card meaning: reason, authority, judgement and intellectual command. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Cloud, Crown, Sword, Swords, Throne, Tree
 
-## Jurisprudence
+## Firm Grip
 
  
 

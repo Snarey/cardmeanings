@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/three-of-pentacles/
 - Published: 2026-07-10T18:12:51.052Z
-- Updated: 2026-07-12T14:19:17.850Z
+- Updated: 2026-12-05T16:09:46.048Z
 - Description: Three of Pentacles tarot card meaning: teamwork, skill, planning and constructive feedback. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
 - Tags: Church, Pentacle, Pentacles, Pillar
 
-## Masonry
+## Teamwork
 
  
 

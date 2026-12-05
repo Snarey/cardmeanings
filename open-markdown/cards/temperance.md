@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Angel, Cup, Flower, Glow, Grey Sky, Major Arcana, Mountain, Path, Water, Wings
 
-## Calibration
+## Adjustment
 
  
 

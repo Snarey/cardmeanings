@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Angel, Bird, Blue Sky, Book, Bull, Cloud, Lion, Major Arcana, Snake, Sphinx, Sword, Wheel, Wings
 
-## Vicissitude
+## Change
 
  
 

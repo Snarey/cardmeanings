@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/king-of-wands/
 - Published: 2026-07-10T18:05:37.505Z
-- Updated: 2026-07-12T14:08:45.107Z
+- Updated: 2026-12-05T16:06:23.819Z
 - Description: King of Wands tarot card meaning: vision, leadership, enterprise and creative authority. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Crown, Lion, Salamander, Throne, Wand, Wands
 
-## Sovereignty
+## Adventure
 
  
 

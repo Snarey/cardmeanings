@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Church, Cross, Crown, Flower, Key, Major Arcana, Pillar, Throne
 
-## Lineage
+## Tradition
 
  
 

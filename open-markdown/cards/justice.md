@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Crown, Major Arcana, Pillar, Scale, Sword, Throne, Veil
 
-## Measure
+## Fairness
 
  
 

@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Church, Pentacle, Pentacles, Snow
 
-## Privation
+## Hardship
 
  
 

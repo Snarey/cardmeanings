@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/six-of-wands/
 - Published: 2026-07-10T18:03:40.948Z
-- Updated: 2026-07-12T14:05:36.720Z
+- Updated: 2026-12-05T16:07:24.358Z
 - Description: Six of Wands tarot card meaning: recognition, victory, confidence and public success. Explore upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Horse, Wand, Wands, Wreath
 
-## Laurels
+## Award
 
  
 

@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Child, City, Couple, Dog, Fruit, Pentacle, Pentacles
 
-## Patrimony
+## Inheritance
 
  
 

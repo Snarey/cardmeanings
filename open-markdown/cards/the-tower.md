@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Black Sky, Cloud, Couple, Crown, Fire, Lightning, Major Arcana, Mountain, Tower
 
-## Rupture
+## Disruption
 
  
 

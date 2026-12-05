@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/death/
 - Published: 2026-07-10T17:53:15.548Z
-- Updated: 2026-07-19T17:12:33.220Z
+- Updated: 2026-12-05T16:05:10.560Z
 - Description: Death tarot card meaning: endings, transition, release and transformation. Explore upright and reversed meanings, symbolism, love, career and advice.
 - Author: Finbarre Snarey
 - Tags: Armour, Boat, Child, Flag, Flower, Glow, Grey Sky, Horse, Major Arcana, Sun, Tower, Water
 
-## Shedding
+## Release
 
  
 

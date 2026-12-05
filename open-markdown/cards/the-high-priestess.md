@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/the-high-priestess/
 - Published: 2026-07-10T17:50:37.705Z
-- Updated: 2026-07-19T17:05:13.276Z
+- Updated: 2026-12-05T16:04:17.187Z
 - Description: The High Priestess tarot card meaning: intuition, hidden knowledge and patient observation. Explore upright and reversed meanings, symbolism and advice.
 - Author: Finbarre Snarey
 - Tags: Blue Sky, Cross, Crown, Fruit, Major Arcana, Moon, Pillar, Scroll, Throne, Veil, Water
 
-## Veiled
+## Mystery
 
  
 

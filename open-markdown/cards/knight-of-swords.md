@@ -2,12 +2,12 @@
 
 - Original: https://cardmeanings.com/cards/knight-of-swords/
 - Published: 2026-07-10T18:11:43.714Z
-- Updated: 2026-12-03T20:34:33.900Z
+- Updated: 2026-12-05T16:03:28.922Z
 - Description: Knight of Swords tarot card meaning: speed, ambition, confrontation and forceful action. Read upright and reversed meanings, symbolism, love, career and advice
 - Author: Finbarre Snarey
 - Tags: Armour, Blue Sky, Cloud, Horse, Sword, Swords, Tree
 
-## Onslaught
+## Headstrong
 
  
 

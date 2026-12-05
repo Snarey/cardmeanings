@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Sword, Swords, Yellow Sky
 
-## Subterfuge
+## Deception
 
  
 

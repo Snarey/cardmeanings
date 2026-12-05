@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: City, Grey Sky, Pentacle, Pentacles, Scale
 
-## Alms
+## Charity
 
  
 

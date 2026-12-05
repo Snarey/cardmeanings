@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Cloud, Flower, Garden, Glow, Grey Sky, Hand, Mountain, Path, Pentacle, Pentacles
 
-## Endowment
+## Gift
 
  
 

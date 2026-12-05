@@ -7,7 +7,7 @@
 - Author: Finbarre Snarey
 - Tags: Dusk Blue Sky, Glow, Lantern, Major Arcana, Mountain, Snow, Star, Wand
 
-## Seclusion
+## Solitude
 
  
 
